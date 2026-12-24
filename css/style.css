@@ -26,3 +26,41 @@ h1 { font-size: 2rem; }
 h2 { font-size: 1.5rem; color: var(--red-dark); }
 h3 { font-size: 1.2rem; }
 a { color: var(--red-dark); }
+
+/* Centred content */
+header, main, footer {
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+footer { border-top: 0.25rem solid var(--red); text-align: center; }
+
+header { max-width: none; background: var(--black); color: var(--white); text-align: center; }
+header h1 { margin: 0.5rem 0; }
+
+/* Sticky Flexbox nav */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--red);
+}
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0.5rem;
+}
+nav a {
+  display: block;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  color: var(--white);
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+nav a:hover { background: var(--black); }
+nav a:focus { background: var(--black); color: var(--gold); outline: 0.2rem solid var(--gold); }
