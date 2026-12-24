@@ -1,0 +1,28 @@
+:root {
+  --red: #da291c;
+  --red-dark: #9e1b12;
+  --gold: #fbe122;
+  --black: #121212;
+  --white: #ffffff;
+  --bg: #f4f4f4;
+  --line: #d5d5d5;
+  --heading-font: "Oswald", "Arial Narrow", sans-serif;
+  --body-font: "Inter", system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--body-font);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--black);
+  background: var(--bg);
+}
+
+h1, h2, h3 { font-family: var(--heading-font); line-height: 1.2; }
+h1 { font-size: 2rem; }
+h2 { font-size: 1.5rem; color: var(--red-dark); }
+h3 { font-size: 1.2rem; }
+a { color: var(--red-dark); }
