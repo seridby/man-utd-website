@@ -27,7 +27,7 @@ h2 { font-size: 1.5rem; color: var(--red-dark); }
 h3 { font-size: 1.2rem; }
 a { color: var(--red-dark); }
 
-
+/* Centred content */
 header, main, footer {
   max-width: 62rem;
   margin: 0 auto;
@@ -38,6 +38,7 @@ footer { border-top: 0.25rem solid var(--red); text-align: center; }
 header { max-width: none; background: var(--black); color: var(--white); text-align: center; }
 header h1 { margin: 0.5rem 0; }
 
+/* Sticky Flexbox nav */
 nav {
   position: sticky;
   top: 0;
@@ -64,13 +65,14 @@ nav a {
 nav a:hover { background: var(--black); }
 nav a:focus { background: var(--black); color: var(--gold); outline: 0.2rem solid var(--gold); }
 
-
+/* Images */
 img { max-width: 100%; height: auto; }
 .featured {
   border-radius: 1rem;
   box-shadow: 0 0.5rem 1.25rem rgba(0, 0, 0, 0.3);
 }
 
+/* Cards: 1 column on phones */
 .cards {
   display: grid;
   grid-template-columns: 1fr;
@@ -95,3 +97,48 @@ mark { background: var(--gold); }
 dt { font-weight: 600; color: var(--red-dark); }
 dd { margin: 0; }
 caption { font-weight: 600; padding: 0.5rem; }
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--white);
+}
+th, td {
+  border: 1px solid var(--line);
+  padding: 0.6rem;
+  text-align: left;
+}
+th { background: var(--black); color: var(--white); }
+tbody tr:nth-child(even) { background: var(--bg); }
+
+/* Form */
+form {
+  max-width: 32rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+label { font-weight: 600; }
+input:not([type="radio"]):not([type="checkbox"]):not([type="submit"]),
+select, textarea {
+  display: block;
+  width: 100%;
+  margin: 0.25rem 0 1rem;
+  padding: 0.6rem;
+  font: inherit;
+  border: 1px solid #777;
+  border-radius: 0.25rem;
+}
+input:focus, select:focus, textarea:focus { outline: 0.2rem solid var(--red); }
+button, input[type="submit"] {
+  font: inherit;
+  padding: 0.6rem 1.25rem;
+  border: 0;
+  border-radius: 0.25rem;
+  background: var(--red);
+  color: var(--white);
+  cursor: pointer;
+}
+button:hover, input[type="submit"]:hover { background: var(--red-dark); }
